@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/ormastes/simple/release/1.0.0/assets/brand/simple-iceman.svg" width="72" alt="Simple"></p>
+
 # simple-qemu
 
 QEMU-based test material for [Simple](https://github.com/ormastes/simple) operating-system work: a unified QEMU runner example and recorded results of the OS QEMU spec suites.
